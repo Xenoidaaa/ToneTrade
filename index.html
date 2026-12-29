@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./dist/output.css">
+  <title>ToneTrade</title>
+</head>
+<body class="min-h-screen bg-[#141213] text-[#F7F1ED] antialiased">
+
+  <header class="flex items-center gap-2.5 border-b border-[#44383B] bg-[#1D191B] px-4 py-3 sm:px-8 lg:px-12">
+    <figure class="shrink-0">
+      <img src="./assets/images/tonetrade-mark.svg" alt="Logo ToneTrade"
+        class="size-10 sm:size-12">
+    </figure>
+    <h2 class="text-2xl leading-none font-extrabold tracking-tight italic sm:text-4xl">TONE<span class="text-[#FF5149]">TRADE</span></h2>
+  </header>
+
+  <main>
+    <section class="flex min-h-112 flex-col items-start justify-center border-b border-[#44383B] bg-[#141213] bg-[linear-gradient(90deg,rgba(20,18,19,0.96),rgba(20,18,19,0.62)_55%,rgba(20,18,19,0.2)),url('/assets/images/bg.png')] bg-cover bg-no-repeat bg-position-[65%_center] px-4 py-16 sm:px-8 md:bg-center lg:min-h-136 lg:px-12">
+      <h1 class="text-5xl leading-[0.95] font-extrabold tracking-tight sm:text-7xl lg:text-8xl">FIND YOUR<br><span class="text-[#FF5149]">TONE.</span></h1>
+      <p class="mt-5 max-w-[34ch] text-base leading-relaxed text-[#C7BCBA]">From the first snippet to the last riff.</p>
+      <a class="mt-7 min-h-12 cursor-pointer rounded-md bg-[#FF5149] px-5 py-3 text-sm font-extrabold text-[#141213] hover:bg-[#FF7567] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F7F1ED]" href="#category">Jelajahi Sekarang</a>
+    </section>
+
+    <section class="flex flex-col items-center border-b border-[#44383B] bg-[#1D191B] px-4 py-10 text-center sm:px-8 sm:py-14">
+      <h3 class="text-3xl leading-tight font-extrabold tracking-tight sm:text-4xl">ABOUT TONE<span class="text-[#FF5149]">TRADE</span></h3>
+      <p class="mt-3 max-w-[55ch] text-base leading-relaxed text-[#C7BCBA]">Gitar yang pas bikin kamu ingin terus main.
+        ToneTrade membantumu mengenali pilihan gitar dan perlengkapan untuk membentuk suara yang kamu cari</p>
+    </section>
+
+    <section class="mx-auto grid max-w-6xl grid-cols-1 gap-x-4 gap-y-4 px-4 py-10 sm:px-8 md:grid-cols-3 lg:px-12
+      [&>a]:flex [&>a]:min-h-48 [&>a]:items-end [&>a]:rounded-lg
+      [&>a]:border [&>a]:border-[#44383B] [&>a]:bg-[#1D191B]
+      [&>a]:bg-cover [&>a]:bg-center [&>a]:bg-no-repeat [&>a]:p-5
+      [&>a]:bg-[linear-gradient(to_top,rgba(20,18,19,0.98),rgba(20,18,19,0.8)_25%,transparent_75%),var(--card-image)]
+      [&>a:hover]:border-[#FF5149] [&>a:focus-visible]:outline-2
+      [&>a:focus-visible]:outline-offset-4 [&>a:focus-visible]:outline-[#FF5149]
+      [&>a>h4]:text-xl [&>a>h4]:leading-tight [&>a>h4]:font-extrabold" id="category">
+      <h2 class="text-3xl leading-tight font-extrabold tracking-tight sm:text-4xl md:col-span-full">CHOOSE YOUR <span class="text-[#FF5149]">STYLE</span></h2>
+      <h3 class="-mt-2 text-sm font-medium text-[#C7BCBA] md:col-span-full">Koleksi ToneTrade</h3>
+      <a class="[--card-image:url('/assets/images/electric.webp')]" href="/pages/electric.html">
+        <h4>GUITAR ELECTRIC</h4>
+      </a>
+      <a class="[--card-image:url('/assets/images/acoustic.webp')]" href="/pages/acoustic.html">
+        <h4>GUITAR ACOUSTIC</h4>
+      </a>
+      <a class="[--card-image:url('/assets/images/gear.webp')]" href=" ">
+        <h4>GEAR (COMING SOON)</h4>
+      </a>
+    </section>
+  </main>
+
+</body>
+</html>
